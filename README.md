@@ -5,7 +5,7 @@ A GUI-based Expense Tracker developed using Python, Tkinter, and MySQL to manage
 
 ## 🚀 Features
 - 🔐 Admin Login System  
-- ➕ Add Expenses  
+- ➕ Add Expenses   
 - ✏️ Edit / Delete Expenses  
 - 🔍 Search Functionality  
 - 📊 Data Visualization (Graphs)  
