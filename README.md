@@ -32,9 +32,9 @@ A GUI-based Expense Tracker developed using Python, Tkinter, and MySQL to manage
 
 
 ### 📊 Graph
-![Graph](BAR CHART.png)
-![Graph](PIE CHART.png)
-![Graph](LINE CHART.png)
+![Graph](BARCHART.png)
+![Graph](PIECHART.png)
+![Graph](LINECHART.png)
 
 ### 📊 Workspace
 ![Workspace](WORKSPACE.png)
